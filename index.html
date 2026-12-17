@@ -83,8 +83,8 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 <body>
 <header><div class="bar">
 <a class="brand" href="#home"><span class="mono">CD</span>Adv. Chandan Dubey</a>
-<nav><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Portal</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-<a class="call" href="#portal">🔒 Login</a>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<a class="call" href="https://my-personal-vault.onrender.com/login" target="_blank" rel="noopener">🔒 Admin Login</a>
 </div></header>
 
 <section class="hero" id="home"><div class="wrap">
@@ -174,13 +174,12 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 </div></section>
 
 <section class="alt" id="portal"><div class="wrap">
-<span class="tag">Client Portal</span><h2>Secure portal for clients and office</h2>
-<p class="sub">Clients can log in to send documents and messages and download their completed files. The office team signs in through Admin Login to manage documents and requests.</p>
+<span class="tag">Client Desk</span><h2>Client desk and office login</h2>
+<p class="sub">The office team signs in through Admin Login to manage clients, documents and payments in a private vault. The first load may take up to a minute.</p>
 <div class="grid">
-<div class="card"><h3>Client Login</h3><p class="sub">Upload the required documents for your service, send a message and download your completed files.</p><a class="btn navy vault" href="https://wa.me/919005291257">Open Client Portal</a></div>
-<div class="card"><h3>Admin Login</h3><p class="sub">For Adv. Chandan Dubey and the office team: store, send and download case documents.</p><a class="btn gold vault" href="https://wa.me/919005291257">Admin Login</a></div>
+<div class="card"><h3>For Clients</h3><p class="sub">Keep the documents listed for your service ready and send them to our office. Your completed files are shared with you by our team.</p><a class="btn navy" href="https://wa.me/919005291257">Send Documents on WhatsApp</a></div>
+<div class="card"><h3>Admin Login</h3><p class="sub">For Adv. Chandan Dubey and the office team: store, send and download case documents.</p><a class="btn gold" href="https://my-personal-vault.onrender.com/login" target="_blank" rel="noopener">Admin Login</a></div>
 </div>
-<p class="note" id="vnote">Portal is being set up. Until then, please share documents on WhatsApp.</p>
 </div></section>
 
 <section class="wrap" id="contact">
@@ -204,9 +203,6 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 <a class="wa" href="https://wa.me/919005291257">💬 WhatsApp</a>
 
 <script>
-/* After deploying the vault app (Render / VPS), paste its https URL here: */
-const VAULT_URL="https://my-personal-vault.onrender.com";
-if(VAULT_URL){document.querySelectorAll(".vault").forEach(a=>a.href=VAULT_URL);const n=document.getElementById("vnote");if(n)n.remove()}
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
   document.querySelectorAll('.pane').forEach(p=>p.classList.toggle('on',p.id===b.dataset.t));
