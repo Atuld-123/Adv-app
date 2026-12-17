@@ -205,7 +205,7 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 
 <script>
 /* After deploying the vault app (Render / VPS), paste its https URL here: */
-const VAULT_URL="";
+const VAULT_URL="https://my-personal-vault.onrender.com";
 if(VAULT_URL){document.querySelectorAll(".vault").forEach(a=>a.href=VAULT_URL);const n=document.getElementById("vnote");if(n)n.remove()}
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
