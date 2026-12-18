@@ -78,12 +78,18 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 .ok{color:#1f8a4c;font-weight:700}.new{background:var(--gold);color:#0b1f4d;border-radius:999px;padding:.1rem .6rem;font:700 .75rem system-ui;margin-left:.4rem}
 .item a{color:var(--gold);font-weight:600;cursor:pointer}
 .toast{position:fixed;left:50%;transform:translateX(-50%);top:calc(70px + env(safe-area-inset-top,0px));background:#1f8a4c;color:#fff;padding:.7rem 1.2rem;border-radius:10px;font:600 .9rem system-ui;z-index:40;display:none;max-width:90vw}
+
+.vwrap{max-width:900px;margin:1.5rem auto 0}
+.vid{position:relative;border-radius:18px;overflow:hidden;background:var(--navy);box-shadow:0 18px 40px rgba(11,31,77,.25);border:1px solid var(--line)}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
+.vcap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem;font:.9rem system-ui;color:var(--muted)}
+.vcap span{background:var(--surface);border:1px solid var(--line);padding:.3rem .8rem;border-radius:999px}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="#home"><span class="mono">CD</span>Adv. Chandan Dubey</a>
-<nav><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<nav><a href="#intro">Intro</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
 <a class="call" href="https://my-personal-vault.onrender.com/login" target="_blank" rel="noopener">🔒 Admin Login</a>
 </div></header>
 
@@ -91,8 +97,20 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 <span class="tag">GST · Income Tax · Legal Compliance</span>
 <h1>Your trusted partner for tax, compliance and legal peace of mind.</h1>
 <p>Adv. Chandan Dubey and a team of CAs, CSs, CMAs and Advocates simplify complex financial and legal processes for businesses and individuals.</p>
-<div class="btns"><a class="btn gold" href="#contact">Book a Consultation</a><a class="btn ghost" href="#portfolio">View Portfolio</a></div>
+<div class="btns"><a class="btn gold" href="#contact">Book a Consultation</a><a class="btn ghost" href="#intro">▶ Watch Intro</a><a class="btn ghost" href="#portfolio">View Portfolio</a></div>
 </div></section>
+
+<section class="wrap" id="intro" style="text-align:center">
+<span class="tag">Introduction</span>
+<h2>Meet Adv. Chandan Dubey</h2>
+<p class="sub" style="margin:0 auto">A short introduction to our office and the services we offer.</p>
+<div class="vwrap"><div class="vid">
+<video controls playsinline preload="metadata" poster="media/poster.jpg" aria-label="Introduction to Adv. Chandan Dubey GST, Tax and Legal Services">
+<source src="media/intro.mp4" type="video/mp4">
+Your browser does not support video. <a href="media/intro.mp4">Download the video</a>.
+</video></div>
+<div class="vcap"><span>GST &amp; Tax</span><span>Legal Compliance</span><span>Licences &amp; Registrations</span></div></div>
+</section>
 
 <section class="wrap" id="about">
 <span class="tag">About Us</span>
