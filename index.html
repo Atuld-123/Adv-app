@@ -96,34 +96,48 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 .chips button{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:.45rem .8rem;border-radius:10px;font:.85rem system-ui;cursor:pointer;text-align:center}
 .chips button.sel{background:var(--navy);color:#fff;border-color:var(--navy)}
 .chips small{display:block;font-size:.7rem;opacity:.75}
+
+.hgrid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+@media(max-width:860px){.hgrid{grid-template-columns:1fr}}
+.hero h1 .gl{color:#e0b45a}
+.hero .wrap.hgrid{padding:3.5rem 1rem}
+.hvid .vid{border:1px solid rgba(255,255,255,.22);box-shadow:0 22px 50px rgba(0,0,0,.4)}
+.hph{color:#fff;text-decoration:none;font:600 .85rem system-ui;white-space:nowrap}
+@media(max-width:1000px){.hph{display:none}}
+.trust{background:#08163a;color:#fff}
+.tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:1.2rem;padding:1.6rem 1rem}
+.tg div{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;align-items:center}
+.tg svg{grid-row:span 2;color:#e0b45a}
+.tg b{font:600 .95rem system-ui}.tg span{font:.8rem system-ui;opacity:.75}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="#home"><span class="mono">CD</span>Adv. Chandan Dubey</a>
-<nav><a href="#intro">Intro</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-<a class="call" href="https://my-personal-vault.onrender.com/login" target="_blank" rel="noopener">🔒 Admin Login</a>
+<nav><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<a class="hph" href="tel:+919005291257">📞 +91 90052 91257</a><a class="call" href="#contact">Book Consultation</a>
 </div></header>
 
-<section class="hero" id="home"><div class="wrap">
+<section class="hero" id="home"><div class="wrap hgrid">
+<div>
 <span class="tag">GST · Income Tax · Legal Compliance</span>
-<h1>Your trusted partner for tax, compliance and legal peace of mind.</h1>
+<h1>Your trusted partner for tax, compliance and <span class="gl">legal peace of mind.</span></h1>
 <p>Adv. Chandan Dubey and a team of CAs, CSs, CMAs and Advocates simplify complex financial and legal processes for businesses and individuals.</p>
-<div class="btns"><a class="btn gold" href="#contact">Book a Consultation</a><a class="btn ghost" href="#intro">▶ Watch Intro</a><a class="btn ghost" href="#portfolio">View Portfolio</a></div>
-</div></section>
-
-<section class="wrap" id="intro" style="text-align:center">
-<span class="tag">Introduction</span>
-<h2>Meet Adv. Chandan Dubey</h2>
-<p class="sub" style="margin:0 auto">A short introduction to our office and the services we offer.</p>
-<div class="vwrap"><div class="vid">
+<div class="btns"><a class="btn gold" href="#contact">Book a Consultation</a><a class="btn ghost" href="#services">Our Services</a></div>
+</div>
+<div class="hvid"><div class="vid">
 <video id="iv" autoplay muted loop playsinline preload="auto" poster="media/poster-v2.jpg" aria-label="Introduction to Adv. Chandan Dubey GST, Tax and Legal Services">
 <source src="media/intro-v2.mp4" type="video/mp4">
 Your browser does not support video. <a href="media/intro-v2.mp4">Download the video</a>.
-</video><button id="snd" type="button" aria-label="Turn sound on">🔊 Sound</button></div>
-<div class="vcap"><span>GST &amp; Tax</span><span>Legal Compliance</span><span>Licences &amp; Registrations</span></div></div>
-</section>
+</video><button id="snd" type="button" aria-label="Turn sound on">🔊 Sound</button></div></div>
+</div></section>
 
+<div class="trust"><div class="wrap tg">
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l10 4v8c0 7-4 11-10 14C10 26 6 22 6 15V7z"/><path d="M11 16l4 4 7-8"/></svg><b>Expert Team</b><span>CAs, CSs, CMAs and Advocates</span></div>
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="11" r="5"/><path d="M6 28c0-6 4-9 10-9s10 3 10 9"/></svg><b>Client Focused</b><span>Personal attention on every matter</span></div>
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M16 8v8l5 3"/></svg><b>Accurate &amp; Timely</b><span>Filings done right, on time</span></div>
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="14" width="18" height="13" rx="2"/><path d="M11 14V10a5 5 0 0110 0v4"/></svg><b>Confidential</b><span>Your documents stay private</span></div>
+</div></div>
 <section class="wrap" id="about">
 <span class="tag">About Us</span>
 <h2>Led by experience, backed by a team of experts</h2>
@@ -233,7 +247,7 @@ Your browser does not support video. <a href="media/intro-v2.mp4">Download the v
 </div>
 </section>
 
-<footer>© 2026 Adv. Chandan Dubey · All Rights Reserved</footer>
+<footer>© 2026 Adv. Chandan Dubey · All Rights Reserved · <a href="https://my-personal-vault.onrender.com/login" target="_blank" rel="noopener" style="color:inherit;opacity:.8">Admin Login</a></footer>
 <a class="wa" href="https://wa.me/919005291257">💬 WhatsApp</a>
 
 <script>
