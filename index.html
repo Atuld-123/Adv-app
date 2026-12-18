@@ -129,28 +129,29 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 .bp .chips button.sel{background:#e0b45a;color:#0b1f4d;border-color:#e0b45a}
 .bp .btn.navy{background:#e0b45a;color:#0b1f4d;font-size:.85rem;width:100%}
 .trust{border-top:1px solid rgba(255,255,255,.08)}
+
+.bgrid{grid-template-columns:1fr!important}
+.bl .svc{grid-template-columns:repeat(3,1fr)}
+.bl .svcc{padding:1.3rem 1rem}
+@media(max-width:900px){.bl .svc{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.bl .svc{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="#home"><span class="mono">CD</span>Adv. Chandan Dubey</a>
-<nav><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-<a class="hph" href="tel:+919005291257">📞 +91 90052 91257</a><a class="call" href="#book">Book Consultation</a>
+<nav><a href="#intro">Intro</a><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
+<a class="hph" href="tel:+919005291257">📞 +91 90052 91257</a><a class="call" href="#contact">Book Consultation</a>
 </div></header>
 
-<section class="hero" id="home"><div class="wrap hgrid">
+<section class="hero" id="home"><div class="wrap">
 <div>
 <span class="tag">Experienced · Dedicated · Compliant</span>
 <h1>Your trusted partner for tax, compliance and <span class="gl">legal peace of mind.</span></h1>
 <p>Adv. Chandan Dubey and a team of CAs, CSs, CMAs and Advocates simplify complex financial and legal processes for businesses and individuals.</p>
-<div class="btns"><a class="btn gold" href="#book">Book a Consultation</a><a class="btn ghost" href="#services">Our Services</a></div>
+<div class="btns"><a class="btn gold" href="#contact">Book a Consultation</a><a class="btn ghost" href="#intro">▶ Watch Intro</a><a class="btn ghost" href="#services">Our Services</a></div>
 <div class="hnote"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v24M9 28h14M7 9h18"/><path d="M7 9l-4 9a4 4 0 008 0zM25 9l-4 9a4 4 0 008 0z"/></svg><span>Professional tax and legal services with integrity and accuracy.</span></div>
 </div>
-<div class="hvid"><div class="vid">
-<video id="iv" autoplay muted loop playsinline preload="auto" poster="media/poster-v2.jpg" aria-label="Introduction to Adv. Chandan Dubey GST, Tax and Legal Services">
-<source src="media/intro-v2.mp4" type="video/mp4">
-Your browser does not support video. <a href="media/intro-v2.mp4">Download the video</a>.
-</video><button id="snd" type="button" aria-label="Turn sound on">🔊 Sound</button></div></div>
 </div></section>
 
 <section class="wrap" id="about">
@@ -165,6 +166,18 @@ Your browser does not support video. <a href="media/intro-v2.mp4">Download the v
 </div>
 </section>
 
+<section class="wrap" id="intro" style="text-align:center">
+<span class="tag">Introduction</span>
+<h2>Meet Adv. Chandan Dubey</h2>
+<p class="sub" style="margin:0 auto">A short introduction to our office and the services we offer.</p>
+<div class="vwrap"><div class="vid">
+<video id="iv" autoplay muted loop playsinline preload="auto" poster="media/poster-v2.jpg" aria-label="Introduction to Adv. Chandan Dubey GST, Tax and Legal Services">
+<source src="media/intro-v2.mp4" type="video/mp4">
+Your browser does not support video. <a href="media/intro-v2.mp4">Download the video</a>.
+</video><button id="snd" type="button" aria-label="Turn sound on">🔊 Sound</button></div>
+<div class="vcap"><span>GST &amp; Tax</span><span>Legal Compliance</span><span>Licences &amp; Registrations</span></div></div>
+</section>
+
 <section id="services" class="band"><div class="wrap bgrid">
 <div class="bl"><div class="bt2">OUR PRACTICE AREAS</div>
 <div class="svc">
@@ -176,13 +189,6 @@ Your browser does not support video. <a href="media/intro-v2.mp4">Download the v
 <div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 42h36M12 42V28M22 42V18M32 42V24M42 42V10"/><path d="M8 20l10-8 8 6 14-10"/></svg></div><h3>Loan &amp; Financial Advisory</h3><p>Loan file preparation, advisory and long-term compliance planning.</p><a class="lm" href="#documents">LEARN MORE →</a></div>
 </div>
 </div>
-<aside class="bp" id="book"><div class="bt">BOOK A CONSULTATION</div><form id="f">
-<input id="n" placeholder="Your name" required>
-<select id="s"><option>GST Registration</option><option>GST Return / Notice</option><option>Income Tax Return</option><option>Trade Mark / ISO / Udyam</option><option>Other</option></select>
-<div class="lblb">Preferred date</div><div class="chips" id="dates"></div><div class="lblb">Preferred time</div><div class="chips" id="times"></div>
-<textarea id="m" rows="3" placeholder="Your message (optional)"></textarea>
-<button class="btn navy" type="submit">Request Consultation on WhatsApp</button>
-</form></aside>
 </div></section>
 
 <div class="trust"><div class="wrap tg">
@@ -264,8 +270,15 @@ Your browser does not support video. <a href="media/intro-v2.mp4">Download the v
 </div></section>
 
 <section class="wrap" id="contact">
-<span class="tag">Contact</span><h2>Get in touch with our office</h2>
-<div style="max-width:520px">
+<span class="tag">Contact</span><h2>Let’s talk about your requirement</h2>
+<div class="two"><div><p class="sub">Choose a preferred date and time. Your request opens on WhatsApp and our team confirms the slot.</p>
+<form id="f">
+<input id="n" placeholder="Your name" required>
+<select id="s"><option>GST Registration</option><option>GST Return / Notice</option><option>Income Tax Return</option><option>Trade Mark / ISO / Udyam</option><option>Other</option></select>
+<div class="lblb">Preferred date</div><div class="chips" id="dates"></div><div class="lblb">Preferred time</div><div class="chips" id="times"></div>
+<textarea id="m" rows="3" placeholder="Your message (optional)"></textarea>
+<button class="btn navy" type="submit">Request Consultation on WhatsApp</button>
+</form></div>
 <div class="card"><h3>Reach us directly</h3>
 <p>📞 <a href="tel:+919005291257">+91 90052 91257</a></p>
 <p>✉ <a href="mailto:adv.chandandubey@gmail.com">adv.chandandubey@gmail.com</a></p>
