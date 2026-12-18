@@ -228,6 +228,14 @@ Your browser does not support video. <a href="media/intro.mp4">Download the vide
   go();
   b.addEventListener('click',function(){v.muted=!v.muted;b.textContent=v.muted?'🔊 Sound':'🔇 Mute';b.setAttribute('aria-label',v.muted?'Turn sound on':'Mute');if(v.paused)go()});
   if('IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){go()}else{v.pause();if(!v.muted){v.muted=true;b.textContent='🔊 Sound'}}})},{threshold:.35}).observe(v)}
+  var evs=['pointerdown','touchend','keydown'];
+  function auto(e){
+    if(b.contains(e.target))return;
+    var r=v.getBoundingClientRect();
+    if(r.bottom>0&&r.top<window.innerHeight&&v.muted){v.muted=false;b.textContent='\uD83D\uDD07 Mute';b.setAttribute('aria-label','Mute');if(v.paused)go()}
+    if(!v.muted)evs.forEach(function(x){document.removeEventListener(x,auto)});
+  }
+  evs.forEach(function(x){document.addEventListener(x,auto,{passive:true})});
 })();
 </script>
 <script>
