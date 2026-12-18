@@ -84,6 +84,7 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 .vid video{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#000}
 .vcap{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;margin-top:1rem;font:.9rem system-ui;color:var(--muted)}
 .vcap span{background:var(--surface);border:1px solid var(--line);padding:.3rem .8rem;border-radius:999px}
+#snd{position:absolute;right:12px;bottom:12px;background:rgba(11,31,77,.85);color:#fff;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:.5rem .9rem;font:600 .85rem system-ui;cursor:pointer;backdrop-filter:blur(4px)}
 </style>
 </head>
 <body>
@@ -105,10 +106,10 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 <h2>Meet Adv. Chandan Dubey</h2>
 <p class="sub" style="margin:0 auto">A short introduction to our office and the services we offer.</p>
 <div class="vwrap"><div class="vid">
-<video controls playsinline preload="metadata" poster="media/poster.jpg" aria-label="Introduction to Adv. Chandan Dubey GST, Tax and Legal Services">
+<video id="iv" autoplay muted loop playsinline preload="auto" poster="media/poster.jpg" aria-label="Introduction to Adv. Chandan Dubey GST, Tax and Legal Services">
 <source src="media/intro.mp4" type="video/mp4">
 Your browser does not support video. <a href="media/intro.mp4">Download the video</a>.
-</video></div>
+</video><button id="snd" type="button" aria-label="Turn sound on">🔊 Sound</button></div>
 <div class="vcap"><span>GST &amp; Tax</span><span>Legal Compliance</span><span>Licences &amp; Registrations</span></div></div>
 </section>
 
@@ -220,6 +221,15 @@ Your browser does not support video. <a href="media/intro.mp4">Download the vide
 <footer>© 2026 Adv. Chandan Dubey · All Rights Reserved</footer>
 <a class="wa" href="https://wa.me/919005291257">💬 WhatsApp</a>
 
+<script>
+(function(){
+  var v=document.getElementById('iv'),b=document.getElementById('snd');if(!v)return;
+  function go(){var p=v.play();if(p&&p.catch)p.catch(function(){v.setAttribute('controls','');b.style.display='none'})}
+  go();
+  b.addEventListener('click',function(){v.muted=!v.muted;b.textContent=v.muted?'🔊 Sound':'🔇 Mute';b.setAttribute('aria-label',v.muted?'Turn sound on':'Mute');if(v.paused)go()});
+  if('IntersectionObserver' in window){new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){go()}else{v.pause();if(!v.muted){v.muted=true;b.textContent='🔊 Sound'}}})},{threshold:.35}).observe(v)}
+})();
+</script>
 <script>
 document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>{
   document.querySelectorAll('.tabs button').forEach(x=>x.setAttribute('aria-selected',x===b));
