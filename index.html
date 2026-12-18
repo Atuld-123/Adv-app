@@ -109,21 +109,42 @@ details ul{margin:0;padding:0 1rem 1rem 2.1rem;color:var(--muted);font-size:.92r
 .tg div{display:grid;grid-template-columns:auto 1fr;column-gap:.8rem;align-items:center}
 .tg svg{grid-row:span 2;color:#e0b45a}
 .tg b{font:600 .95rem system-ui}.tg span{font:.8rem system-ui;opacity:.75}
+
+.hnote{display:flex;gap:.7rem;align-items:center;margin-top:1.6rem;color:#e0b45a;font:.88rem system-ui}.hnote span{color:rgba(255,255,255,.8)}
+.band{background:var(--bg)}
+.bgrid{display:grid;grid-template-columns:1fr 340px;gap:1.5rem;padding:2.2rem 1rem}
+@media(max-width:900px){.bgrid{grid-template-columns:1fr}}
+.bt2{font:700 .78rem system-ui;letter-spacing:.14em;color:var(--gold);margin-bottom:.9rem;padding-left:.2rem}
+.bl .svc{margin-top:0;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))}
+.bl .svcc{padding:1.1rem .9rem}.bl .svcc h3{font-size:1rem}.bl .svcc p{font-size:.82rem}
+.lm{display:inline-block;margin-top:.7rem;font:700 .72rem system-ui;letter-spacing:.1em;color:var(--gold);text-decoration:none}
+.bp{background:var(--navy);color:#fff;border-radius:14px;padding:1.4rem 1.2rem;align-self:start}
+.bt{font:700 .85rem system-ui;letter-spacing:.12em;color:#e0b45a;margin-bottom:.4rem}
+.bp form{margin-top:.6rem}
+.bp input,.bp select,.bp textarea{background:rgba(255,255,255,.07);border:1px solid rgba(224,180,90,.45);color:#fff;font-size:.92rem}
+.bp input::placeholder,.bp textarea::placeholder{color:rgba(255,255,255,.6)}
+.bp select option{color:#0f1b3d}
+.bp .lblb{color:rgba(255,255,255,.7)}
+.bp .chips button{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.28);font-size:.78rem;padding:.38rem .6rem}
+.bp .chips button.sel{background:#e0b45a;color:#0b1f4d;border-color:#e0b45a}
+.bp .btn.navy{background:#e0b45a;color:#0b1f4d;font-size:.85rem;width:100%}
+.trust{border-top:1px solid rgba(255,255,255,.08)}
 </style>
 </head>
 <body>
 <header><div class="bar">
 <a class="brand" href="#home"><span class="mono">CD</span>Adv. Chandan Dubey</a>
 <nav><a href="#about">About</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#portal">Client Desk</a><a href="#guide">GST &amp; ITR</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-<a class="hph" href="tel:+919005291257">📞 +91 90052 91257</a><a class="call" href="#contact">Book Consultation</a>
+<a class="hph" href="tel:+919005291257">📞 +91 90052 91257</a><a class="call" href="#book">Book Consultation</a>
 </div></header>
 
 <section class="hero" id="home"><div class="wrap hgrid">
 <div>
-<span class="tag">GST · Income Tax · Legal Compliance</span>
+<span class="tag">Experienced · Dedicated · Compliant</span>
 <h1>Your trusted partner for tax, compliance and <span class="gl">legal peace of mind.</span></h1>
 <p>Adv. Chandan Dubey and a team of CAs, CSs, CMAs and Advocates simplify complex financial and legal processes for businesses and individuals.</p>
-<div class="btns"><a class="btn gold" href="#contact">Book a Consultation</a><a class="btn ghost" href="#services">Our Services</a></div>
+<div class="btns"><a class="btn gold" href="#book">Book a Consultation</a><a class="btn ghost" href="#services">Our Services</a></div>
+<div class="hnote"><svg viewBox="0 0 32 32" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 4v24M9 28h14M7 9h18"/><path d="M7 9l-4 9a4 4 0 008 0zM25 9l-4 9a4 4 0 008 0z"/></svg><span>Professional tax and legal services with integrity and accuracy.</span></div>
 </div>
 <div class="hvid"><div class="vid">
 <video id="iv" autoplay muted loop playsinline preload="auto" poster="media/poster-v2.jpg" aria-label="Introduction to Adv. Chandan Dubey GST, Tax and Legal Services">
@@ -132,12 +153,6 @@ Your browser does not support video. <a href="media/intro-v2.mp4">Download the v
 </video><button id="snd" type="button" aria-label="Turn sound on">🔊 Sound</button></div></div>
 </div></section>
 
-<div class="trust"><div class="wrap tg">
-<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l10 4v8c0 7-4 11-10 14C10 26 6 22 6 15V7z"/><path d="M11 16l4 4 7-8"/></svg><b>Expert Team</b><span>CAs, CSs, CMAs and Advocates</span></div>
-<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="11" r="5"/><path d="M6 28c0-6 4-9 10-9s10 3 10 9"/></svg><b>Client Focused</b><span>Personal attention on every matter</span></div>
-<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M16 8v8l5 3"/></svg><b>Accurate &amp; Timely</b><span>Filings done right, on time</span></div>
-<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="14" width="18" height="13" rx="2"/><path d="M11 14V10a5 5 0 0110 0v4"/></svg><b>Confidential</b><span>Your documents stay private</span></div>
-</div></div>
 <section class="wrap" id="about">
 <span class="tag">About Us</span>
 <h2>Led by experience, backed by a team of experts</h2>
@@ -150,18 +165,37 @@ Your browser does not support video. <a href="media/intro-v2.mp4">Download the v
 </div>
 </section>
 
-<section class="alt" id="services"><div class="wrap">
-<span class="tag">Our Services</span>
-<h2>Everything your business needs, under one roof</h2>
+<section id="services" class="band"><div class="wrap bgrid">
+<div class="bl"><div class="bt2">OUR PRACTICE AREAS</div>
 <div class="svc">
-<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="9" width="36" height="32" rx="4"/><path d="M6 19h36M15 5v8M33 5v8M17 30l5 5 9-10"/></svg></div><h3>GST Compliance</h3><p>GST registration, return filing, refund and departmental notice handling.</p></div>
-<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5h18l8 8v30H12z"/><path d="M30 5v8h8M18 24h14M18 30h14M18 36h9"/></svg></div><h3>Income Tax &amp; TDS</h3><p>ITR filing, TDS filing and refund, balance sheet and accounting support.</p></div>
-<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="8" width="30" height="34" rx="2"/><path d="M16 16h4M28 16h4M16 24h4M28 24h4M20 42v-8h8v8"/></svg></div><h3>Registrations &amp; Licences</h3><p>Udyam (MSME), PF, FSSAI, labour licence, import export (IEC) and RCMC.</p></div>
-<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6 17-15 21C15 39 9 32 9 22V11z"/><path d="M17 24l5 5 9-10"/></svg></div><h3>Trade Mark &amp; ISO</h3><p>Trade mark, brand logo and ISO certificate registrations.</p></div>
-<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7v34M12 41h24M10 14h28"/><path d="M10 14l-6 14a6 6 0 0012 0zM38 14l-6 14a6 6 0 0012 0z"/></svg></div><h3>Notices &amp; Representation</h3><p>GST refund and notice solutions with professional legal representation.</p></div>
-<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 42h36M12 42V28M22 42V18M32 42V24M42 42V10"/><path d="M8 20l10-8 8 6 14-10"/></svg></div><h3>Loan &amp; Financial Advisory</h3><p>Loan file preparation, advisory and long-term compliance planning.</p></div>
+<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="9" width="36" height="32" rx="4"/><path d="M6 19h36M15 5v8M33 5v8M17 30l5 5 9-10"/></svg></div><h3>GST Compliance</h3><p>GST registration, return filing, refund and departmental notice handling.</p><a class="lm" href="#documents">LEARN MORE →</a></div>
+<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5h18l8 8v30H12z"/><path d="M30 5v8h8M18 24h14M18 30h14M18 36h9"/></svg></div><h3>Income Tax &amp; TDS</h3><p>ITR filing, TDS filing and refund, balance sheet and accounting support.</p><a class="lm" href="#documents">LEARN MORE →</a></div>
+<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="8" width="30" height="34" rx="2"/><path d="M16 16h4M28 16h4M16 24h4M28 24h4M20 42v-8h8v8"/></svg></div><h3>Registrations &amp; Licences</h3><p>Udyam (MSME), PF, FSSAI, labour licence, import export (IEC) and RCMC.</p><a class="lm" href="#documents">LEARN MORE →</a></div>
+<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5l15 6v11c0 10-6 17-15 21C15 39 9 32 9 22V11z"/><path d="M17 24l5 5 9-10"/></svg></div><h3>Trade Mark &amp; ISO</h3><p>Trade mark, brand logo and ISO certificate registrations.</p><a class="lm" href="#documents">LEARN MORE →</a></div>
+<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 7v34M12 41h24M10 14h28"/><path d="M10 14l-6 14a6 6 0 0012 0zM38 14l-6 14a6 6 0 0012 0z"/></svg></div><h3>Notices &amp; Representation</h3><p>GST refund and notice solutions with professional legal representation.</p><a class="lm" href="#documents">LEARN MORE →</a></div>
+<div class="svcc"><div class="ico"><svg viewBox="0 0 48 48" width="46" height="46" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 42h36M12 42V28M22 42V18M32 42V24M42 42V10"/><path d="M8 20l10-8 8 6 14-10"/></svg></div><h3>Loan &amp; Financial Advisory</h3><p>Loan file preparation, advisory and long-term compliance planning.</p><a class="lm" href="#documents">LEARN MORE →</a></div>
 </div>
-<h3 style="margin-top:2rem">Documents required, service by service</h3><p class="sub">Keep these ready. You can upload them securely in the <a href="#portal" style="color:var(--gold)">Client Portal</a>.</p><details><summary>GST Registration</summary><ul><li>PAN card of business / proprietor</li><li>Aadhaar card and passport photo</li><li>Address proof of premises (electricity bill, or rent agreement + owner NOC)</li><li>Bank account proof (cancelled cheque or passbook)</li><li>Firms / companies: partnership deed or incorporation certificate</li></ul></details><details><summary>GST Return Filing</summary><ul><li>GSTIN and portal access details</li><li>Sales invoices and purchase invoices for the period</li><li>Bank statement for the period</li></ul></details><details><summary>GST Refund / Notice</summary><ul><li>Copy of the notice or order received</li><li>Returns filed and related invoices</li><li>Bank account details for refund</li></ul></details><details><summary>PF Registration &amp; Returns</summary><ul><li>PAN and Aadhaar of employer</li><li>Employee list with Aadhaar, bank details and UAN</li><li>Business registration proof and cancelled cheque</li></ul></details><details><summary>Udyam (MSME) Registration</summary><ul><li>Aadhaar of proprietor / partner / director</li><li>PAN (and GSTIN if available)</li><li>Bank account details</li><li>Business activity and start date</li></ul></details><details><summary>Trade Mark / Logo / ISO</summary><ul><li>Applicant ID and address proof</li><li>Logo or brand name, with business description</li><li>Date of first use (if already in use)</li><li>ISO: business registration, GST / Udyam and scope of work</li></ul></details><details><summary>Income Tax Return (ITR)</summary><ul><li>PAN and Aadhaar</li><li>Form 16 / salary slips or business income details</li><li>Bank statements and interest certificates</li><li>Investment and deduction proofs (80C, 80D etc.)</li><li>Capital gains statements, if any</li></ul></details><details><summary>Balance Sheet / Audit / Accounting</summary><ul><li>Sales, purchase and expense records</li><li>Bank statements for the full year</li><li>Stock, loan and fixed asset details</li><li>Previous year balance sheet</li></ul></details><details><summary>TDS Filing &amp; Refund</summary><ul><li>TAN and portal details</li><li>Challans of TDS deposited</li><li>Deductee list with PAN and amounts</li><li>Form 26AS / previous returns</li></ul></details><details><summary>Loan File &amp; Advisor</summary><ul><li>KYC (PAN, Aadhaar) and photos</li><li>Last 2–3 years ITR with computation</li><li>12 months bank statement</li><li>Business proof and project report / quotation</li></ul></details><details><summary>FSSAI / Food Licence</summary><ul><li>Photo and ID (Aadhaar, PAN)</li><li>Premises proof (rent agreement or ownership)</li><li>List of food products</li><li>Business registration proof, if any</li></ul></details><details><summary>Labour Licence</summary><ul><li>Owner Aadhaar and PAN</li><li>Premises proof and business details</li><li>Employee / labour count and list</li></ul></details><details><summary>Import Export Licence (IEC) / RCMC</summary><ul><li>PAN and Aadhaar</li><li>Cancelled cheque or bank certificate</li><li>Address proof and passport photo</li><li>RCMC: IEC, GST and product details</li></ul></details>
+</div>
+<aside class="bp" id="book"><div class="bt">BOOK A CONSULTATION</div><form id="f">
+<input id="n" placeholder="Your name" required>
+<select id="s"><option>GST Registration</option><option>GST Return / Notice</option><option>Income Tax Return</option><option>Trade Mark / ISO / Udyam</option><option>Other</option></select>
+<div class="lblb">Preferred date</div><div class="chips" id="dates"></div><div class="lblb">Preferred time</div><div class="chips" id="times"></div>
+<textarea id="m" rows="3" placeholder="Your message (optional)"></textarea>
+<button class="btn navy" type="submit">Request Consultation on WhatsApp</button>
+</form></aside>
+</div></section>
+
+<div class="trust"><div class="wrap tg">
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3l10 4v8c0 7-4 11-10 14C10 26 6 22 6 15V7z"/><path d="M11 16l4 4 7-8"/></svg><b>Expert Team</b><span>CAs, CSs, CMAs and Advocates</span></div>
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="11" r="5"/><path d="M6 28c0-6 4-9 10-9s10 3 10 9"/></svg><b>Client Focused</b><span>Personal attention on every matter</span></div>
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12"/><path d="M16 8v8l5 3"/></svg><b>Accurate &amp; Timely</b><span>Filings done right, on time</span></div>
+<div><svg viewBox="0 0 32 32" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="14" width="18" height="13" rx="2"/><path d="M11 14V10a5 5 0 0110 0v4"/></svg><b>Confidential</b><span>Your documents stay private</span></div>
+</div></div>
+
+<section class="alt" id="documents"><div class="wrap">
+<span class="tag">Documents</span>
+<h2>Documents required for each service</h2>
+<p class="sub">Keep these ready and send them to our office on WhatsApp. Tap a service to see its list.</p><details><summary>GST Registration</summary><ul><li>PAN card of business / proprietor</li><li>Aadhaar card and passport photo</li><li>Address proof of premises (electricity bill, or rent agreement + owner NOC)</li><li>Bank account proof (cancelled cheque or passbook)</li><li>Firms / companies: partnership deed or incorporation certificate</li></ul></details><details><summary>GST Return Filing</summary><ul><li>GSTIN and portal access details</li><li>Sales invoices and purchase invoices for the period</li><li>Bank statement for the period</li></ul></details><details><summary>GST Refund / Notice</summary><ul><li>Copy of the notice or order received</li><li>Returns filed and related invoices</li><li>Bank account details for refund</li></ul></details><details><summary>PF Registration &amp; Returns</summary><ul><li>PAN and Aadhaar of employer</li><li>Employee list with Aadhaar, bank details and UAN</li><li>Business registration proof and cancelled cheque</li></ul></details><details><summary>Udyam (MSME) Registration</summary><ul><li>Aadhaar of proprietor / partner / director</li><li>PAN (and GSTIN if available)</li><li>Bank account details</li><li>Business activity and start date</li></ul></details><details><summary>Trade Mark / Logo / ISO</summary><ul><li>Applicant ID and address proof</li><li>Logo or brand name, with business description</li><li>Date of first use (if already in use)</li><li>ISO: business registration, GST / Udyam and scope of work</li></ul></details><details><summary>Income Tax Return (ITR)</summary><ul><li>PAN and Aadhaar</li><li>Form 16 / salary slips or business income details</li><li>Bank statements and interest certificates</li><li>Investment and deduction proofs (80C, 80D etc.)</li><li>Capital gains statements, if any</li></ul></details><details><summary>Balance Sheet / Audit / Accounting</summary><ul><li>Sales, purchase and expense records</li><li>Bank statements for the full year</li><li>Stock, loan and fixed asset details</li><li>Previous year balance sheet</li></ul></details><details><summary>TDS Filing &amp; Refund</summary><ul><li>TAN and portal details</li><li>Challans of TDS deposited</li><li>Deductee list with PAN and amounts</li><li>Form 26AS / previous returns</li></ul></details><details><summary>Loan File &amp; Advisor</summary><ul><li>KYC (PAN, Aadhaar) and photos</li><li>Last 2–3 years ITR with computation</li><li>12 months bank statement</li><li>Business proof and project report / quotation</li></ul></details><details><summary>FSSAI / Food Licence</summary><ul><li>Photo and ID (Aadhaar, PAN)</li><li>Premises proof (rent agreement or ownership)</li><li>List of food products</li><li>Business registration proof, if any</li></ul></details><details><summary>Labour Licence</summary><ul><li>Owner Aadhaar and PAN</li><li>Premises proof and business details</li><li>Employee / labour count and list</li></ul></details><details><summary>Import Export Licence (IEC) / RCMC</summary><ul><li>PAN and Aadhaar</li><li>Cancelled cheque or bank certificate</li><li>Address proof and passport photo</li><li>RCMC: IEC, GST and product details</li></ul></details>
 </div></section>
 
 <section class="wrap" id="portfolio">
@@ -230,16 +264,8 @@ Your browser does not support video. <a href="media/intro-v2.mp4">Download the v
 </div></section>
 
 <section class="wrap" id="contact">
-<span class="tag">Contact</span><h2>Let’s talk about your requirement</h2>
-<div class="two">
-<div><p class="sub">Choose a preferred date and time. Your request opens on WhatsApp and our team confirms the slot.</p>
-<form id="f">
-<input id="n" placeholder="Your name" required>
-<select id="s"><option>GST Registration</option><option>GST Return / Notice</option><option>Income Tax Return</option><option>Trade Mark / ISO / Udyam</option><option>Other</option></select>
-<div class="lblb">Preferred date</div><div class="chips" id="dates"></div><div class="lblb">Preferred time</div><div class="chips" id="times"></div>
-<textarea id="m" rows="3" placeholder="Your message (optional)"></textarea>
-<button class="btn navy" type="submit">Request Consultation on WhatsApp</button>
-</form></div>
+<span class="tag">Contact</span><h2>Get in touch with our office</h2>
+<div style="max-width:520px">
 <div class="card"><h3>Reach us directly</h3>
 <p>📞 <a href="tel:+919005291257">+91 90052 91257</a></p>
 <p>✉ <a href="mailto:adv.chandandubey@gmail.com">adv.chandandubey@gmail.com</a></p>
